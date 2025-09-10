@@ -14,8 +14,8 @@
 
 #include <libmnl/libmnl.h>
 
-//#define ETHTOOL_MSG_MODULE_EEPROM_SET 44
-#define ETHTOOL_MSG_MODULE_EEPROM_SET 46
+//#define ETHTOOL_MSG_MODULE_EEPROM_SET 44  // For Linux Kernel v6.6
+#define ETHTOOL_MSG_MODULE_EEPROM_SET 46    // For Linux Kernel v6.12
 
 #define DECLARE_ATTR_TB_INFO(tbl) \
 	struct attr_tb_info tbl ## _info = { (tbl), (MNL_ARRAY_SIZE(tbl) - 1) }
